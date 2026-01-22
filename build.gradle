@@ -37,7 +37,10 @@ subprojects {
   spotless {
     java {
       googleJavaFormat()
+      //target Java files
       target "src/**/*.java"
+      //but exclude generated java files from openapi specs
+      targetExclude "build/generated/**"
     }
   }
 
