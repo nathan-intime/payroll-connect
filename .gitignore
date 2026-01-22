@@ -1,0 +1,60 @@
+# Remove Build outputs
+# -----------------------------------------------------------------------------
+/build/
+/**/build/
+
+# Remove Gradle internal files
+# -----------------------------------------------------------------------------
+.gradle/
+
+# IDE / Editor files
+# -----------------------------------------------------------------------------
+# Editor-specific metadata. The team is using different editors so ensure we exclude all
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Zed
+.zed/
+
+# OS / Environment files
+# -----------------------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs & temporary files
+# -----------------------------------------------------------------------------
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Test & tooling outputs
+# -----------------------------------------------------------------------------
+/out/
+/target/
+
+# Dependency caches
+# -----------------------------------------------------------------------------
+node_modules/
+
+# Secrets & local overrides
+# -----------------------------------------------------------------------------
+.env
+.env.*
+*.local
+*.secret

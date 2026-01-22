@@ -1,0 +1,20 @@
+plugins {
+  id "application"
+}
+
+dependencies {
+  implementation project(":application")
+  implementation project(":engine")
+  implementation project(":domain")
+  implementation project(":ports")
+  implementation project(":shared")
+
+  implementation project(":adapters:sinks-meta")
+  implementation project(":adapters:sinks-result")
+  implementation project(":adapters:persistence")
+  implementation project(":adapters:rules-nected")   // or gorules
+}
+
+application {
+  mainClass = "com.intime.payrollconnect.cli.Main"
+}

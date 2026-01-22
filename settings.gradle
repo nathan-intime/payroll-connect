@@ -1,0 +1,20 @@
+rootProject.name = "payroll-connect"
+
+include(
+  "app",
+  "engine",
+  "application",
+  "domain",
+  "ports",
+  "shared",
+
+  "adapters:cli",
+  "adapters:worker",
+  "adapters:source-live",
+  "adapters:source-snapshot",
+  "adapters:rules-gorules",
+  "adapters:rules-nected",
+  "adapters:sinks-result",
+  "adapters:sinks-meta",
+  "adapters:persistence"
+)
